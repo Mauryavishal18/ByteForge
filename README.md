@@ -192,3 +192,5 @@ See `frontend/.env.example` and `backend/.env.example` for all required variable
 
 ##Author 
 Vishal Maurya and Virat Trivedi
+
+for contact : xxx4567
